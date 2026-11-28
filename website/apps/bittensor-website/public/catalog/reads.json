@@ -390,8 +390,8 @@
         "container": "Rails",
         "name": "NextOrder",
         "path": "pallets/rails/src/lib.rs",
-        "line": 270,
-        "url": "/code/pallets/rails/src/lib.rs#L270",
+        "line": 273,
+        "url": "/code/pallets/rails/src/lib.rs#L273",
         "raw_url": "/code/raw/pallets/rails/src/lib.rs"
       },
       {
@@ -399,8 +399,8 @@
         "container": "Rails",
         "name": "Receipts",
         "path": "pallets/rails/src/lib.rs",
-        "line": 274,
-        "url": "/code/pallets/rails/src/lib.rs#L274",
+        "line": 277,
+        "url": "/code/pallets/rails/src/lib.rs#L277",
         "raw_url": "/code/raw/pallets/rails/src/lib.rs"
       }
     ]
@@ -439,8 +439,8 @@
         "container": "Rails",
         "name": "TaoSupply",
         "path": "pallets/rails/src/lib.rs",
-        "line": 351,
-        "url": "/code/pallets/rails/src/lib.rs#L351",
+        "line": 354,
+        "url": "/code/pallets/rails/src/lib.rs#L354",
         "raw_url": "/code/raw/pallets/rails/src/lib.rs"
       },
       {
@@ -448,8 +448,8 @@
         "container": "Rails",
         "name": "TaoCap",
         "path": "pallets/rails/src/lib.rs",
-        "line": 355,
-        "url": "/code/pallets/rails/src/lib.rs#L355",
+        "line": 358,
+        "url": "/code/pallets/rails/src/lib.rs#L358",
         "raw_url": "/code/raw/pallets/rails/src/lib.rs"
       },
       {
@@ -457,8 +457,8 @@
         "container": "Rails",
         "name": "NextOrder",
         "path": "pallets/rails/src/lib.rs",
-        "line": 270,
-        "url": "/code/pallets/rails/src/lib.rs#L270",
+        "line": 273,
+        "url": "/code/pallets/rails/src/lib.rs#L273",
         "raw_url": "/code/raw/pallets/rails/src/lib.rs"
       },
       {
@@ -466,8 +466,8 @@
         "container": "Rails",
         "name": "MessageReserve",
         "path": "pallets/rails/src/lib.rs",
-        "line": 327,
-        "url": "/code/pallets/rails/src/lib.rs#L327",
+        "line": 330,
+        "url": "/code/pallets/rails/src/lib.rs#L330",
         "raw_url": "/code/raw/pallets/rails/src/lib.rs"
       },
       {
@@ -475,8 +475,8 @@
         "container": "Rails",
         "name": "MessageCeiling",
         "path": "pallets/rails/src/lib.rs",
-        "line": 334,
-        "url": "/code/pallets/rails/src/lib.rs#L334",
+        "line": 337,
+        "url": "/code/pallets/rails/src/lib.rs#L337",
         "raw_url": "/code/raw/pallets/rails/src/lib.rs"
       },
       {
@@ -484,8 +484,8 @@
         "container": "Rails",
         "name": "OrderLimit",
         "path": "pallets/rails/src/lib.rs",
-        "line": 312,
-        "url": "/code/pallets/rails/src/lib.rs#L312",
+        "line": 315,
+        "url": "/code/pallets/rails/src/lib.rs#L315",
         "raw_url": "/code/raw/pallets/rails/src/lib.rs"
       },
       {
@@ -493,8 +493,8 @@
         "container": "Rails",
         "name": "MaxOrderSlots",
         "path": "pallets/rails/src/lib.rs",
-        "line": 318,
-        "url": "/code/pallets/rails/src/lib.rs#L318",
+        "line": 321,
+        "url": "/code/pallets/rails/src/lib.rs#L321",
         "raw_url": "/code/raw/pallets/rails/src/lib.rs"
       },
       {
@@ -502,8 +502,8 @@
         "container": "Rails",
         "name": "NextMessage",
         "path": "pallets/rails/src/lib.rs",
-        "line": 280,
-        "url": "/code/pallets/rails/src/lib.rs#L280",
+        "line": 283,
+        "url": "/code/pallets/rails/src/lib.rs#L283",
         "raw_url": "/code/raw/pallets/rails/src/lib.rs"
       },
       {
@@ -511,8 +511,8 @@
         "container": "Rails",
         "name": "NextOutbound",
         "path": "pallets/rails/src/lib.rs",
-        "line": 286,
-        "url": "/code/pallets/rails/src/lib.rs#L286",
+        "line": 289,
+        "url": "/code/pallets/rails/src/lib.rs#L289",
         "raw_url": "/code/raw/pallets/rails/src/lib.rs"
       },
       {
@@ -520,8 +520,8 @@
         "container": "Rails",
         "name": "Outbox",
         "path": "pallets/rails/src/lib.rs",
-        "line": 291,
-        "url": "/code/pallets/rails/src/lib.rs#L291",
+        "line": 294,
+        "url": "/code/pallets/rails/src/lib.rs#L294",
         "raw_url": "/code/raw/pallets/rails/src/lib.rs"
       },
       {
@@ -2344,8 +2344,8 @@
         "container": "Rails",
         "name": "Tokens",
         "path": "pallets/rails/src/lib.rs",
-        "line": 339,
-        "url": "/code/pallets/rails/src/lib.rs#L339",
+        "line": 342,
+        "url": "/code/pallets/rails/src/lib.rs#L342",
         "raw_url": "/code/raw/pallets/rails/src/lib.rs"
       },
       {
@@ -2353,8 +2353,8 @@
         "container": "Rails",
         "name": "AlphaSupply",
         "path": "pallets/rails/src/lib.rs",
-        "line": 364,
-        "url": "/code/pallets/rails/src/lib.rs#L364",
+        "line": 367,
+        "url": "/code/pallets/rails/src/lib.rs#L367",
         "raw_url": "/code/raw/pallets/rails/src/lib.rs"
       },
       {
