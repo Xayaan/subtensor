@@ -579,7 +579,7 @@ class Rails:
     Outbox = Item('Rails', 'Outbox', 'Message')
     Deferred = Item('Rails', 'Deferred', 'u32')
     HeadSince = Item('Rails', 'HeadSince', 'u32')
-    OrderSlots = Item('Rails', 'OrderSlots', 'u32')
+    OrderLimit = Item('Rails', 'OrderLimit', 'u64')
     MaxOrderSlots = Item('Rails', 'MaxOrderSlots', 'u32')
     MessageReserve = Item('Rails', 'MessageReserve', 'TaoBalance')
     MessageCeiling = Item('Rails', 'MessageCeiling', 'TaoBalance')

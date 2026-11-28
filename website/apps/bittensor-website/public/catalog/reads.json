@@ -390,8 +390,8 @@
         "container": "Rails",
         "name": "NextOrder",
         "path": "pallets/rails/src/lib.rs",
-        "line": 258,
-        "url": "/code/pallets/rails/src/lib.rs#L258",
+        "line": 270,
+        "url": "/code/pallets/rails/src/lib.rs#L270",
         "raw_url": "/code/raw/pallets/rails/src/lib.rs"
       },
       {
@@ -399,8 +399,8 @@
         "container": "Rails",
         "name": "Receipts",
         "path": "pallets/rails/src/lib.rs",
-        "line": 262,
-        "url": "/code/pallets/rails/src/lib.rs#L262",
+        "line": 274,
+        "url": "/code/pallets/rails/src/lib.rs#L274",
         "raw_url": "/code/raw/pallets/rails/src/lib.rs"
       }
     ]
@@ -408,7 +408,7 @@
   {
     "name": "bridges",
     "summary": "Every bridge that may mint tUSD: its chain, portal, caps and what it has outstanding.",
-    "description": "Every bridge that may mint tUSD: its chain, portal, caps and what it has outstanding.\n\n`outstanding_tusd` is the tUSD the bridge minted and has not burned: the\nstablecoin its vault must hold. `mint_cap_tusd` bounds it. `tao_supply`\nand `tao_cap` are the canonical TAO on the bridge's chain and its cap.\n\nThe last eight fields say who pays for the hub's messages to the bridge's\nchain. `message_account` holds the TAO for them, and `message_budget` is\nwhat it can pay: its balance less the existential deposit. `message_reserve`\nis what the hub sets aside for each message, or None while it is not set,\nand `message_ceiling` is the most the hub pays for one: above the reserve\nit pays from what the account can spare. `messages_waiting` is how many\nhave not left the hub. `messages_deferred` lists the numbers of those\namong them that are deferred: they left the line because the transport\ncharged more for them than was paid, or the gateway could not hand them\nover, and the gateway sends each one when somebody asks it to (`btcli\nbridge flush --message`).\n\n`order_slots` and `max_order_slots` say how many orders the bridge's chain\nmay send. A slot is the hub's promise to answer one order: the hub keeps a\nplace in the bridge's queue and a reserve in the account for that answer.\nThe portal on the other chain takes an order only if it holds a slot.\n`order_slots` counts the slots that are out: at the portal, on their way\nto it, or used by an order that the hub has not taken yet. The hub gives\nslots back with its payments, up to `max_order_slots`, as far as the\naccount covers them. Anyone can pay into the account\n(`Rails.fund_messages`).",
+    "description": "Every bridge that may mint tUSD: its chain, portal, caps and what it has outstanding.\n\n`outstanding_tusd` is the tUSD the bridge minted and has not burned: the\nstablecoin its vault must hold. `mint_cap_tusd` bounds it. `tao_supply`\nand `tao_cap` are the canonical TAO on the bridge's chain and its cap.\n\nThe last eight fields say who pays for the hub's messages to the bridge's\nchain. `message_account` holds the TAO for them, and `message_budget` is\nwhat it can pay: its balance less the existential deposit. `message_reserve`\nis what the hub sets aside for each message, or None while it is not set,\nand `message_ceiling` is the most the hub pays for one: above the reserve\nit pays from what the account can spare. `messages_waiting` is how many\nhave not left the hub. `messages_deferred` lists the numbers of those\namong them that are deferred: they left the line because the transport\ncharged more for them than was paid, or the gateway could not hand them\nover, and the gateway sends each one when somebody asks it to (`btcli\nbridge flush --message`).\n\n`order_limit`, `order_slots` and `max_order_slots` say how many orders the\nbridge's chain may send. The portal on the other chain sends the orders\nwhose number is below `order_limit`, and no other. `next_order` is the\nnumber of the next order that the hub takes, so `order_slots`, the\ndifference, counts the order slots that are out. A slot is the hub's\npromise to answer one order: the hub keeps a place in the bridge's queue\nand a reserve in the account for that answer. The portal holds the slots,\nor the limit that gives them is on its way to it, or an order that used\none is on its way to the hub.\n\nThe hub raises the limit so that up to `max_order_slots` are out, as far\nas the queue and the account have room, and never lowers it. Each payment\nto the portal takes the limit along. The limit is a total, so a message\nthat is late or lost costs the portal no slot: the next one says the same\nor more. `order_limit_waiting` is the highest limit that a message still\nin the hub carries, or None if none carries one: while it is\n`order_limit`, the portal gets the limit when that message leaves. Anyone\ncan have the hub send the limit alone (`Rails.grant_slots`, which costs\nthe caller `message_ceiling`, paid into the account) and anyone can pay\ninto the account (`Rails.fund_messages`).",
     "params": {},
     "param_docs": {},
     "category": "Canonical rails",
@@ -439,8 +439,8 @@
         "container": "Rails",
         "name": "TaoSupply",
         "path": "pallets/rails/src/lib.rs",
-        "line": 338,
-        "url": "/code/pallets/rails/src/lib.rs#L338",
+        "line": 351,
+        "url": "/code/pallets/rails/src/lib.rs#L351",
         "raw_url": "/code/raw/pallets/rails/src/lib.rs"
       },
       {
@@ -448,8 +448,8 @@
         "container": "Rails",
         "name": "TaoCap",
         "path": "pallets/rails/src/lib.rs",
-        "line": 342,
-        "url": "/code/pallets/rails/src/lib.rs#L342",
+        "line": 355,
+        "url": "/code/pallets/rails/src/lib.rs#L355",
         "raw_url": "/code/raw/pallets/rails/src/lib.rs"
       },
       {
@@ -457,8 +457,8 @@
         "container": "Rails",
         "name": "NextOrder",
         "path": "pallets/rails/src/lib.rs",
-        "line": 258,
-        "url": "/code/pallets/rails/src/lib.rs#L258",
+        "line": 270,
+        "url": "/code/pallets/rails/src/lib.rs#L270",
         "raw_url": "/code/raw/pallets/rails/src/lib.rs"
       },
       {
@@ -466,8 +466,8 @@
         "container": "Rails",
         "name": "MessageReserve",
         "path": "pallets/rails/src/lib.rs",
-        "line": 314,
-        "url": "/code/pallets/rails/src/lib.rs#L314",
+        "line": 327,
+        "url": "/code/pallets/rails/src/lib.rs#L327",
         "raw_url": "/code/raw/pallets/rails/src/lib.rs"
       },
       {
@@ -475,17 +475,17 @@
         "container": "Rails",
         "name": "MessageCeiling",
         "path": "pallets/rails/src/lib.rs",
-        "line": 321,
-        "url": "/code/pallets/rails/src/lib.rs#L321",
+        "line": 334,
+        "url": "/code/pallets/rails/src/lib.rs#L334",
         "raw_url": "/code/raw/pallets/rails/src/lib.rs"
       },
       {
         "kind": "storage",
         "container": "Rails",
-        "name": "OrderSlots",
+        "name": "OrderLimit",
         "path": "pallets/rails/src/lib.rs",
-        "line": 299,
-        "url": "/code/pallets/rails/src/lib.rs#L299",
+        "line": 312,
+        "url": "/code/pallets/rails/src/lib.rs#L312",
         "raw_url": "/code/raw/pallets/rails/src/lib.rs"
       },
       {
@@ -493,8 +493,8 @@
         "container": "Rails",
         "name": "MaxOrderSlots",
         "path": "pallets/rails/src/lib.rs",
-        "line": 305,
-        "url": "/code/pallets/rails/src/lib.rs#L305",
+        "line": 318,
+        "url": "/code/pallets/rails/src/lib.rs#L318",
         "raw_url": "/code/raw/pallets/rails/src/lib.rs"
       },
       {
@@ -502,8 +502,8 @@
         "container": "Rails",
         "name": "NextMessage",
         "path": "pallets/rails/src/lib.rs",
-        "line": 268,
-        "url": "/code/pallets/rails/src/lib.rs#L268",
+        "line": 280,
+        "url": "/code/pallets/rails/src/lib.rs#L280",
         "raw_url": "/code/raw/pallets/rails/src/lib.rs"
       },
       {
@@ -511,8 +511,8 @@
         "container": "Rails",
         "name": "NextOutbound",
         "path": "pallets/rails/src/lib.rs",
-        "line": 274,
-        "url": "/code/pallets/rails/src/lib.rs#L274",
+        "line": 286,
+        "url": "/code/pallets/rails/src/lib.rs#L286",
         "raw_url": "/code/raw/pallets/rails/src/lib.rs"
       },
       {
@@ -520,8 +520,8 @@
         "container": "Rails",
         "name": "Outbox",
         "path": "pallets/rails/src/lib.rs",
-        "line": 279,
-        "url": "/code/pallets/rails/src/lib.rs#L279",
+        "line": 291,
+        "url": "/code/pallets/rails/src/lib.rs#L291",
         "raw_url": "/code/raw/pallets/rails/src/lib.rs"
       },
       {
@@ -2344,8 +2344,8 @@
         "container": "Rails",
         "name": "Tokens",
         "path": "pallets/rails/src/lib.rs",
-        "line": 326,
-        "url": "/code/pallets/rails/src/lib.rs#L326",
+        "line": 339,
+        "url": "/code/pallets/rails/src/lib.rs#L339",
         "raw_url": "/code/raw/pallets/rails/src/lib.rs"
       },
       {
@@ -2353,8 +2353,8 @@
         "container": "Rails",
         "name": "AlphaSupply",
         "path": "pallets/rails/src/lib.rs",
-        "line": 351,
-        "url": "/code/pallets/rails/src/lib.rs#L351",
+        "line": 364,
+        "url": "/code/pallets/rails/src/lib.rs#L364",
         "raw_url": "/code/raw/pallets/rails/src/lib.rs"
       },
       {
