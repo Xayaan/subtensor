@@ -385,6 +385,7 @@ class SubtensorModule:
     GammaSpentByPayer = Item('SubtensorModule', 'GammaSpentByPayer', 'GammaBalance')
     IndexSubnets = Item('SubtensorModule', 'IndexSubnets', 'BoundedVec')
     IndexRefreshedAt = Item('SubtensorModule', 'IndexRefreshedAt', 'u64')
+    LongestParentKeys = Item('SubtensorModule', 'LongestParentKeys', 'u32')
     SubnetGammaPrice = Item('SubtensorModule', 'SubnetGammaPrice', 'FixedU128')
     SubnetGammaEmission = Item('SubtensorModule', 'SubnetGammaEmission', 'BoundedVec')
     PendingGammaEmission = Item('SubtensorModule', 'PendingGammaEmission', 'AlphaBalance')

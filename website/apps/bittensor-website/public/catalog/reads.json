@@ -802,8 +802,8 @@
         "container": "SubtensorModule",
         "name": "ColdkeySwapV2PolicySnapshots",
         "path": "pallets/subtensor/src/lib.rs",
-        "line": 4390,
-        "url": "/code/pallets/subtensor/src/lib.rs#L4390",
+        "line": 4398,
+        "url": "/code/pallets/subtensor/src/lib.rs#L4398",
         "raw_url": "/code/raw/pallets/subtensor/src/lib.rs"
       },
       {
@@ -3098,8 +3098,8 @@
         "container": "SubtensorModule",
         "name": "SubnetGammaEmissionWhitelisted",
         "path": "pallets/subtensor/src/lib.rs",
-        "line": 4340,
-        "url": "/code/pallets/subtensor/src/lib.rs#L4340",
+        "line": 4348,
+        "url": "/code/pallets/subtensor/src/lib.rs#L4348",
         "raw_url": "/code/raw/pallets/subtensor/src/lib.rs"
       }
     ]
@@ -3399,8 +3399,8 @@
         "container": "SubtensorModule",
         "name": "TaoUsdPriceOracle",
         "path": "pallets/subtensor/src/lib.rs",
-        "line": 4345,
-        "url": "/code/pallets/subtensor/src/lib.rs#L4345",
+        "line": 4353,
+        "url": "/code/pallets/subtensor/src/lib.rs#L4353",
         "raw_url": "/code/raw/pallets/subtensor/src/lib.rs"
       },
       {
@@ -3408,8 +3408,8 @@
         "container": "SubtensorModule",
         "name": "TaoUsdPrice",
         "path": "pallets/subtensor/src/lib.rs",
-        "line": 4349,
-        "url": "/code/pallets/subtensor/src/lib.rs#L4349",
+        "line": 4357,
+        "url": "/code/pallets/subtensor/src/lib.rs#L4357",
         "raw_url": "/code/raw/pallets/subtensor/src/lib.rs"
       }
     ]
